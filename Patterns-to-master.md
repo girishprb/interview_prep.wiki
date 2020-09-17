@@ -5,14 +5,16 @@ Here are a few patterns to master
 - Graph Traversals (DFS, BFS, Topological Sort, Dijkstra's)
     - Min Distance (with/without k hops)
     - Reachability
+    - Ordering
 - BST and Binary Tree (Inorder, Pre/Post, BFS/DFS, height/diameter)
 - Arrays (prefix sums, left/right pointers)
-- Strings (BFS/DFS, pattern matching - Rolling Hash/KMP)
+- Strings (palindromes, BFS/DFS, pattern matching - Rolling Hash/KMP)
 - Trie
 - Union Find
 - Dynamic Programming
     - Kadane's Algorithm
     - Monotonic queues
+- Quick select (Alternative to heap sort for kth element)
 - Fenwick Tree
 - Segment Tree and Interval Tree
 
