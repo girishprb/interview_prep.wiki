@@ -10,4 +10,11 @@ Here are few patterns to master in the order of priority
 - Arrays (prefix sums, left/right pointers)
 - Strings (BFS/DFS, pattern matching - Rolling Hash/KMP)
 - Trie
+- Union Find
+- Dynamic Programming
+    - Kadane's Algorithm
+    - Monotonic queues
+- Fenwick Tree
+- Segment Tree and Interval Tree
+
 
