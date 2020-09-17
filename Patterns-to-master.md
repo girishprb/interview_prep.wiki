@@ -1,5 +1,4 @@
-Here are few patterns to master in the order of priority
-
+Here are a few patterns to master
 - Sliding Window
 - Binary Search Patterns
 - Using Min/Max Heap
