@@ -13,4 +13,4 @@
 - Links
     - System Design Primer: https://github.com/donnemartin/system-design-primer
     - High Scalability - http://highscalability.com/
-    - https://embeddedartistry.com/blog/2018/04/26/embedded-rules-of-thumb/
+    - Embedded Rules of Thumb - https://embeddedartistry.com/blog/2018/04/26/embedded-rules-of-thumb/
