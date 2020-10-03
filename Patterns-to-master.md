@@ -1,6 +1,13 @@
 Here are a few patterns to master
 - Sliding Window
 - Binary Search Patterns
+    - find exact match
+    - find closest match
+    - find starting index|first occurrance (left bound)
+    - find ending index|last occurrance (right bound)
+    - find number of occurrences
+    - unidirectional binary search (increments in pow of 2 which max idx is unknown)
+    - Find in rotated sorted array
 - Using Min/Max Heap
 - Graph Traversals (DFS, BFS, Topological Sort, Dijkstra's)
     - Min Distance (with/without k hops) (BFS)
