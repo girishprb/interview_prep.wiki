@@ -26,4 +26,7 @@ Here are a few patterns to master
 - Fenwick Tree
 - Segment Tree and Interval Tree
 
+### Bonus Algos
+- [Boyer Moore majority voting algorithm](https://medium.com/@hengwang/algorithm-boyer-moore-majority-voting-528e2d23fb25)
+
 
